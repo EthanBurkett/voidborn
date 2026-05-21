@@ -1,0 +1,25 @@
+{
+  "id": "rust_vein",
+  "displayName": "<gold>Rust Vein",
+  "displayMaterial": "RAW_IRON",
+  "groundMaterial": "GRANITE",
+  "skill": "salvage",
+  "tier": 1,
+  "xp": 25,
+  "miningTimeMs": 3000,
+  "respawnSeconds": 30,
+  "drops": [
+    { "itemId": "rust_shard", "amount": 1, "chance": 1.0 },
+    { "itemId": "rust_shard", "amount": 1, "chance": 0.4 }
+  ],
+  "positions": [
+    { "x": 110, "z": 40 },
+    { "x": 140, "z": -90 },
+    { "x": -80, "z": 130 },
+    { "x": -150, "z": -60 },
+    { "x": 200, "z": 20 },
+    { "x": 70, "z": -180 },
+    { "x": -220, "z": 90 },
+    { "x": 180, "z": -200 }
+  ]
+}

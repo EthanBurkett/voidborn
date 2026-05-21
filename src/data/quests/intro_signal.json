@@ -1,0 +1,27 @@
+{
+  "id": "intro_signal",
+  "title": "<yellow>Faint Signal",
+  "description": "<gray>Officer Vance picked up movement in the Rusted Plains. Thin out the patrol.",
+  "giver": "quest_officer",
+  "minLevel": 1,
+  "steps": [
+    {
+      "id": "kill_drones",
+      "kind": "mobKill",
+      "mobId": "scrap_drone_t1",
+      "count": 3,
+      "description": "<gray>Take down 3 Scrap Drones."
+    },
+    {
+      "id": "return_to_officer",
+      "kind": "talkTo",
+      "npcId": "quest_officer",
+      "description": "<gray>Report back to Officer Vance."
+    }
+  ],
+  "rewards": {
+    "credits": 50,
+    "xp": [{ "skill": "melee", "amount": 100 }],
+    "items": [{ "itemId": "stim_pack", "amount": 3 }]
+  }
+}

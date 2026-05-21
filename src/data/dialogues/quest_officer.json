@@ -1,0 +1,37 @@
+{
+  "npcId": "quest_officer",
+  "nodes": {
+    "greet": {
+      "text": [
+        "<gray>Welcome to the Voidborn outpost, recruit.",
+        "<gray>You ready to make yourself useful?"
+      ],
+      "choices": [
+        { "label": "<yellow>What's the mission?", "goto": "mission_intro" },
+        { "label": "<white>Who's in charge here?", "goto": "lore_chain" },
+        { "label": "<gray>Goodbye.", "goto": "$end" }
+      ]
+    },
+    "mission_intro": {
+      "text": [
+        "<gray>The drones in the Rusted Plains are getting bold.",
+        "<gray>Thin them out. Three should do."
+      ],
+      "choices": [
+        {
+          "label": "<gold>I'll handle it.",
+          "goto": "action:start_quest:intro_signal"
+        },
+        { "label": "<gray>Maybe later.", "goto": "greet" }
+      ]
+    },
+    "lore_chain": {
+      "text": [
+        "<gray>You're looking at her.",
+        "<gray>The brass don't make it out here.",
+        "<gray>What's left of the brass, anyway."
+      ],
+      "choices": [{ "label": "<gray>I see.", "goto": "greet" }]
+    }
+  }
+}

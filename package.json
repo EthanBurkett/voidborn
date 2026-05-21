@@ -1,0 +1,25 @@
+{
+  "name": "voidborn",
+  "version": "0.0.1",
+  "description": "A sci-fi salvage MMO built on TypeCraft (TS-driven Paper plugin) with MongoDB persistence.",
+  "module": "src/index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun src/index.ts --watch src/**/*.ts ",
+    "start": "bun src/index.ts",
+    "typecheck": "bunx tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "typecraft": "file:../typedcraft/typescript-proxy",
+    "mongoose": "^8.8.0",
+    "simplex-noise": "^4.0.3",
+    "zod": "^4.1.8"
+  }
+}

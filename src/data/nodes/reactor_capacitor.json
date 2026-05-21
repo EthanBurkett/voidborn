@@ -1,0 +1,22 @@
+{
+  "id": "reactor_capacitor",
+  "displayName": "<light_purple>Reactor Capacitor",
+  "displayMaterial": "PRISMARINE_CRYSTALS",
+  "groundMaterial": "PRISMARINE",
+  "skill": "salvage",
+  "tier": 3,
+  "xp": 200,
+  "miningTimeMs": 6000,
+  "respawnSeconds": 60,
+  "drops": [
+    { "itemId": "drone_optic", "amount": 1, "chance": 1.0 },
+    { "itemId": "void_filament", "amount": 1, "chance": 0.25 }
+  ],
+  "positions": [
+    { "x": 800, "z": 400 },
+    { "x": 900, "z": -500 },
+    { "x": -850, "z": 600 },
+    { "x": -1000, "z": -350 },
+    { "x": 1100, "z": 200 }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "synth_vendor_shop",
+  "title": "<aqua>Synthia's Synthesizer",
+  "forSale": [
+    { "itemId": "stim_pack", "price": 15 },
+    { "itemId": "stim_pack_mk2", "price": 60, "minLevel": { "skill": "fortitude", "level": 15 } }
+  ],
+  "buybacks": []
+}

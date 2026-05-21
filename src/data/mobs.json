@@ -1,0 +1,111 @@
+[
+  {
+    "id": "scrap_drone_t1",
+    "displayName": "<gray>Scrap Drone",
+    "baseType": "ZOMBIE",
+    "tier": 1,
+    "level": 3,
+    "maxHealth": 18,
+    "baseDefense": 1,
+    "baseAttack": 4,
+    "speed": 0,
+    "glowing": false,
+    "creditDrop": { "min": 1, "max": 4 },
+    "xpAward": { "melee": 12, "marksman": 12, "tech": 10 },
+    "drops": [
+      { "itemId": "rust_shard", "chance": 0.7, "min": 1, "max": 2 }
+    ],
+    "zones": ["rusted_plains"]
+  },
+  {
+    "id": "scuttler_t1",
+    "displayName": "<dark_green>Scuttler",
+    "baseType": "SPIDER",
+    "tier": 1,
+    "level": 5,
+    "maxHealth": 14,
+    "baseDefense": 0,
+    "baseAttack": 5,
+    "speed": 1,
+    "glowing": false,
+    "creditDrop": { "min": 2, "max": 5 },
+    "xpAward": { "melee": 15, "marksman": 15, "tech": 12 },
+    "drops": [
+      { "itemId": "rust_shard", "chance": 0.5, "min": 1, "max": 1 }
+    ],
+    "zones": ["rusted_plains"]
+  },
+  {
+    "id": "wretch_t1",
+    "displayName": "<gray>Wretch",
+    "baseType": "HUSK",
+    "tier": 1,
+    "level": 8,
+    "maxHealth": 24,
+    "baseDefense": 2,
+    "baseAttack": 6,
+    "speed": 0,
+    "glowing": false,
+    "creditDrop": { "min": 3, "max": 7 },
+    "xpAward": { "melee": 22, "marksman": 22, "tech": 18 },
+    "drops": [
+      { "itemId": "rust_shard", "chance": 0.8, "min": 1, "max": 3 }
+    ],
+    "zones": ["rusted_plains", "glasswastes"]
+  },
+  {
+    "id": "shard_walker_t2",
+    "displayName": "<white>Shard Walker",
+    "baseType": "STRAY",
+    "tier": 2,
+    "level": 15,
+    "maxHealth": 40,
+    "baseDefense": 3,
+    "baseAttack": 9,
+    "speed": 1,
+    "glowing": true,
+    "creditDrop": { "min": 6, "max": 14 },
+    "xpAward": { "melee": 50, "marksman": 55, "tech": 45 },
+    "drops": [
+      { "itemId": "rust_shard", "chance": 0.9, "min": 2, "max": 4 },
+      { "itemId": "drone_optic", "chance": 0.3, "min": 1, "max": 1 }
+    ],
+    "zones": ["glasswastes"]
+  },
+  {
+    "id": "heavy_drone_t2",
+    "displayName": "<gold>Heavy Drone",
+    "baseType": "PIGLIN_BRUTE",
+    "tier": 2,
+    "level": 20,
+    "maxHealth": 70,
+    "baseDefense": 5,
+    "baseAttack": 12,
+    "speed": 0,
+    "glowing": true,
+    "creditDrop": { "min": 12, "max": 24 },
+    "xpAward": { "melee": 80, "marksman": 80, "tech": 70 },
+    "drops": [
+      { "itemId": "drone_optic", "chance": 0.6, "min": 1, "max": 2 }
+    ],
+    "zones": ["glasswastes", "reactor_coast"]
+  },
+  {
+    "id": "fracture_wraith_t3",
+    "displayName": "<dark_purple>Fracture Wraith",
+    "baseType": "WITHER_SKELETON",
+    "tier": 3,
+    "level": 35,
+    "maxHealth": 120,
+    "baseDefense": 8,
+    "baseAttack": 18,
+    "speed": 2,
+    "glowing": true,
+    "creditDrop": { "min": 25, "max": 50 },
+    "xpAward": { "melee": 180, "marksman": 180, "tech": 220 },
+    "drops": [
+      { "itemId": "void_filament", "chance": 0.4, "min": 1, "max": 1 }
+    ],
+    "zones": ["reactor_coast", "bonefield"]
+  }
+]

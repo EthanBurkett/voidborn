@@ -1,0 +1,119 @@
+[
+  {
+    "id": "spawn_station",
+    "name": "Spawn Station",
+    "displayName": "<gold>Spawn Station",
+    "tier": 0,
+    "color": "<gold>",
+    "minRadius": 0,
+    "maxRadius": 60,
+    "mobIds": [],
+    "maxMobsPerZone": 0,
+    "pvpAllowed": false,
+    "description": "<gray>Last known safe outpost.",
+    "overlayRules": []
+  },
+  {
+    "id": "rusted_plains",
+    "name": "Rusted Plains",
+    "displayName": "<gold>Rusted Plains",
+    "tier": 1,
+    "color": "<gold>",
+    "minRadius": 60,
+    "maxRadius": 300,
+    "mobIds": ["scrap_drone_t1", "scuttler_t1", "wretch_t1"],
+    "maxMobsPerZone": 12,
+    "pvpAllowed": true,
+    "description": "<gray>Iron-shot dunes. Drones still patrol the wreckage.",
+    "overlayRules": [
+      { "from": ["GRASS_BLOCK"], "to": "ORANGE_TERRACOTTA", "noiseMin": 0.3 },
+      { "from": ["GRASS_BLOCK"], "to": "COARSE_DIRT" },
+      { "from": ["DIRT", "PODZOL"], "to": "GRANITE", "noiseMin": 0.1 },
+      { "from": ["STONE"], "to": "GRANITE", "noiseMin": 0.2 },
+      { "from": ["OAK_LEAVES", "BIRCH_LEAVES", "SPRUCE_LEAVES"], "to": "DEAD_BUSH", "noiseMin": 0.45 }
+    ]
+  },
+  {
+    "id": "glasswastes",
+    "name": "Glasswastes",
+    "displayName": "<white>Glasswastes",
+    "tier": 2,
+    "color": "<white>",
+    "minRadius": 300,
+    "maxRadius": 700,
+    "mobIds": ["wretch_t1", "shard_walker_t2", "heavy_drone_t2"],
+    "maxMobsPerZone": 10,
+    "pvpAllowed": true,
+    "description": "<gray>A field of shattered crystal. Sharp things move underneath.",
+    "overlayRules": [
+      { "from": ["GRASS_BLOCK"], "to": "WHITE_CONCRETE", "noiseMin": 0.4 },
+      { "from": ["GRASS_BLOCK"], "to": "SMOOTH_QUARTZ", "noiseMin": 0.1 },
+      { "from": ["GRASS_BLOCK"], "to": "WHITE_TERRACOTTA" },
+      { "from": ["DIRT", "COARSE_DIRT", "PODZOL"], "to": "WHITE_CONCRETE_POWDER" },
+      { "from": ["STONE"], "to": "CALCITE", "noiseMin": 0.2 },
+      { "from": ["STONE"], "to": "DIORITE" }
+    ]
+  },
+  {
+    "id": "reactor_coast",
+    "name": "Reactor Coast",
+    "displayName": "<light_purple>Reactor Coast",
+    "tier": 3,
+    "color": "<light_purple>",
+    "minRadius": 700,
+    "maxRadius": 1200,
+    "mobIds": ["heavy_drone_t2", "fracture_wraith_t3"],
+    "maxMobsPerZone": 8,
+    "pvpAllowed": true,
+    "description": "<gray>Leaking coolant rivers. The pylons sing at dusk.",
+    "overlayRules": [
+      { "from": ["GRASS_BLOCK"], "to": "MAGENTA_CONCRETE", "noiseMin": 0.45 },
+      { "from": ["GRASS_BLOCK"], "to": "LIME_CONCRETE_POWDER", "noiseMin": 0.15 },
+      { "from": ["GRASS_BLOCK"], "to": "WARPED_NYLIUM" },
+      { "from": ["DIRT", "COARSE_DIRT"], "to": "WARPED_WART_BLOCK" },
+      { "from": ["STONE"], "to": "PRISMARINE", "noiseMin": 0.25 },
+      { "from": ["WATER"], "to": "PURPLE_STAINED_GLASS", "noiseMin": 0.5 }
+    ]
+  },
+  {
+    "id": "bonefield",
+    "name": "Bonefield",
+    "displayName": "<yellow>Bonefield",
+    "tier": 4,
+    "color": "<yellow>",
+    "minRadius": 1200,
+    "maxRadius": 1800,
+    "mobIds": ["fracture_wraith_t3"],
+    "maxMobsPerZone": 6,
+    "pvpAllowed": true,
+    "description": "<gray>White soil. Nothing grows here, but plenty walks.",
+    "overlayRules": [
+      { "from": ["GRASS_BLOCK"], "to": "BONE_BLOCK", "noiseMin": 0.3 },
+      { "from": ["GRASS_BLOCK"], "to": "SOUL_SAND" },
+      { "from": ["DIRT", "COARSE_DIRT"], "to": "SOUL_SOIL" },
+      { "from": ["STONE"], "to": "BONE_BLOCK", "noiseMin": 0.4 },
+      { "from": ["STONE"], "to": "TUFF" }
+    ]
+  },
+  {
+    "id": "voidedge",
+    "name": "Voidedge",
+    "displayName": "<dark_purple><bold>Voidedge",
+    "tier": 5,
+    "color": "<dark_purple>",
+    "minRadius": 1800,
+    "maxRadius": 999999,
+    "mobIds": ["fracture_wraith_t3"],
+    "maxMobsPerZone": 4,
+    "pvpAllowed": true,
+    "description": "<gray>Reality is thin here. Don't stand still.",
+    "overlayRules": [
+      { "from": ["GRASS_BLOCK"], "to": "SCULK", "noiseMin": 0.3 },
+      { "from": ["GRASS_BLOCK"], "to": "BLACK_CONCRETE" },
+      { "from": ["DIRT", "COARSE_DIRT"], "to": "SCULK_VEIN" },
+      { "from": ["STONE"], "to": "OBSIDIAN", "noiseMin": 0.45 },
+      { "from": ["STONE"], "to": "BLACKSTONE" },
+      { "from": ["OAK_LEAVES", "BIRCH_LEAVES", "SPRUCE_LEAVES"], "to": "SCULK_SHRIEKER", "noiseMin": 0.6 }
+    ]
+  }
+]

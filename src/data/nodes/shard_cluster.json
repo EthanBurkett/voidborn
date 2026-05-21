@@ -1,0 +1,23 @@
+{
+  "id": "shard_cluster",
+  "displayName": "<white>Shard Cluster",
+  "displayMaterial": "AMETHYST_SHARD",
+  "groundMaterial": "CALCITE",
+  "skill": "salvage",
+  "tier": 2,
+  "xp": 75,
+  "miningTimeMs": 4500,
+  "respawnSeconds": 45,
+  "drops": [
+    { "itemId": "drone_optic", "amount": 1, "chance": 0.6 },
+    { "itemId": "rust_shard", "amount": 2, "chance": 1.0 }
+  ],
+  "positions": [
+    { "x": 380, "z": 250 },
+    { "x": 450, "z": -300 },
+    { "x": -420, "z": 380 },
+    { "x": -500, "z": -200 },
+    { "x": 600, "z": 100 },
+    { "x": 320, "z": -550 }
+  ]
+}

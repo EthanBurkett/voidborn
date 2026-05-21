@@ -1,0 +1,26 @@
+{
+  "npcId": "synth_vendor",
+  "nodes": {
+    "greet": {
+      "text": [
+        "<gray>Synthesizer's online.",
+        "<gray>Need rations? Stim packs?"
+      ],
+      "choices": [
+        { "label": "<aqua>Browse stim packs.", "goto": "action:open_shop:synth_vendor_shop" },
+        { "label": "<gray>How do you make them?", "goto": "lore" },
+        { "label": "<gray>Goodbye.", "goto": "$end" }
+      ]
+    },
+    "lore": {
+      "text": [
+        "<gray>The synthesizer needs organic matter.",
+        "<gray>Scavenge from the bone field, bring it back.",
+        "<gray>I make the rations. You pay me. Easy."
+      ],
+      "choices": [
+        { "label": "<gray>Sounds fair.", "goto": "greet" }
+      ]
+    }
+  }
+}

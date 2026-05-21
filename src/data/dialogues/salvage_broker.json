@@ -1,0 +1,37 @@
+{
+  "npcId": "salvage_broker",
+  "nodes": {
+    "greet": {
+      "text": [
+        "<gray>You look like you've seen the dunes.",
+        "<gray>Buying or selling?"
+      ],
+      "choices": [
+        { "label": "<yellow>Show me what you have.", "goto": "action:open_shop:salvage_broker_shop" },
+        { "label": "<white>What is this place?", "goto": "lore" },
+        { "label": "<gray>Goodbye.", "goto": "$end" }
+      ]
+    },
+    "lore": {
+      "text": [
+        "<gray>This was a salvage outpost. <italic>Was<reset>.",
+        "<gray>Then the Voidedge opened, and...",
+        "<gray>We don't talk about what's east."
+      ],
+      "choices": [
+        { "label": "<white>What's east?", "goto": "lore_east" },
+        { "label": "<gray>Understood.", "goto": "greet" }
+      ]
+    },
+    "lore_east": {
+      "text": [
+        "<gray>I said we don't talk about it.",
+        "<gray>If you have to know, walk past Bonefield.",
+        "<gray>Don't say I didn't warn you."
+      ],
+      "choices": [
+        { "label": "<gray>...", "goto": "$end" }
+      ]
+    }
+  }
+}

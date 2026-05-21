@@ -1,0 +1,11 @@
+[
+  { "id": "melee",       "displayName": "<red>Melee",         "icon": "IRON_SWORD",   "category": "combat",    "description": "Damage dealt up close." },
+  { "id": "marksman",    "displayName": "<green>Marksman",    "icon": "BOW",          "category": "combat",    "description": "Damage dealt at range." },
+  { "id": "tech",        "displayName": "<aqua>Tech",         "icon": "BLAZE_ROD",    "category": "combat",    "description": "Reality-fracture routines (magic eq.)." },
+  { "id": "fortitude",   "displayName": "<gold>Fortitude",    "icon": "TOTEM_OF_UNDYING", "category": "combat", "description": "Max hull integrity (HP)." },
+  { "id": "salvage",     "displayName": "<gray>Salvage",      "icon": "IRON_PICKAXE", "category": "gathering", "description": "Strip materials from derelict structures." },
+  { "id": "scavenge",    "displayName": "<dark_green>Scavenge","icon": "IRON_AXE",    "category": "gathering", "description": "Recover organic matter from mutant zones." },
+  { "id": "hack",        "displayName": "<light_purple>Hack", "icon": "COMPASS",      "category": "gathering", "description": "Extract data from terminals." },
+  { "id": "fabricate",   "displayName": "<yellow>Fabricate",  "icon": "ANVIL",        "category": "crafting",  "description": "Assemble weapons and armor." },
+  { "id": "synthesize",  "displayName": "<dark_purple>Synthesize", "icon": "BREWING_STAND", "category": "crafting", "description": "Synthesize rations and consumables." }
+]

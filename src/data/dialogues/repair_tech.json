@@ -1,0 +1,26 @@
+{
+  "npcId": "repair_tech",
+  "nodes": {
+    "greet": {
+      "text": [
+        "<gray>You look beat up.",
+        "<gray>Sit still — I'll patch the hull."
+      ],
+      "choices": [
+        { "label": "<red>Heal me up.", "goto": "action:heal" },
+        { "label": "<white>Where'd you learn this?", "goto": "lore" },
+        { "label": "<gray>Goodbye.", "goto": "$end" }
+      ]
+    },
+    "lore": {
+      "text": [
+        "<gray>Field medicine, mostly.",
+        "<gray>The bay's old, but it remembers how to fix people.",
+        "<gray>Mostly."
+      ],
+      "choices": [
+        { "label": "<gray>Comforting.", "goto": "greet" }
+      ]
+    }
+  }
+}

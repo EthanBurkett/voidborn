@@ -1,0 +1,38 @@
+[
+  {
+    "id": "salvage_broker",
+    "displayName": "<gold>Korr<gray>, <italic>Salvage Broker",
+    "subtitle": "<dark_gray>Trades scrap for credits",
+    "baseType": "VILLAGER",
+    "location": { "x": -10, "y": 65, "z": -10, "yaw": 135 },
+    "startNode": "greet",
+    "glowing": true
+  },
+  {
+    "id": "synth_vendor",
+    "displayName": "<aqua>Synthia<gray>, <italic>Synth Vendor",
+    "subtitle": "<dark_gray>Sells stim packs and rations",
+    "baseType": "VILLAGER",
+    "location": { "x": 10, "y": 65, "z": -10, "yaw": -135 },
+    "startNode": "greet",
+    "glowing": true
+  },
+  {
+    "id": "quest_officer",
+    "displayName": "<yellow>Officer Vance<gray>, <italic>Mission Control",
+    "subtitle": "<dark_gray>Hands out missions",
+    "baseType": "VILLAGER",
+    "location": { "x": 10, "y": 65, "z": 10, "yaw": -45 },
+    "startNode": "greet",
+    "glowing": true
+  },
+  {
+    "id": "repair_tech",
+    "displayName": "<red>Marz<gray>, <italic>Repair Tech",
+    "subtitle": "<dark_gray>Refills hull integrity",
+    "baseType": "VILLAGER",
+    "location": { "x": -10, "y": 65, "z": 10, "yaw": 45 },
+    "startNode": "greet",
+    "glowing": true
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "id": "salvage_broker_shop",
+  "title": "<gold>Korr's Salvage Counter",
+  "forSale": [
+    { "itemId": "salvaged_blade", "price": 100 },
+    { "itemId": "scrap_bow", "price": 80 },
+    { "itemId": "patchwork_helmet", "price": 40 },
+    { "itemId": "patchwork_chestplate", "price": 60 },
+    { "itemId": "patchwork_leggings", "price": 55 },
+    { "itemId": "patchwork_boots", "price": 35 },
+    { "itemId": "fracture_wand", "price": 250, "minLevel": { "skill": "tech", "level": 10 } },
+    { "itemId": "shockblade", "price": 600, "minLevel": { "skill": "melee", "level": 25 } }
+  ],
+  "buybacks": [
+    { "itemId": "rust_shard", "price": 3 },
+    { "itemId": "drone_optic", "price": 8 },
+    { "itemId": "void_filament", "price": 25 }
+  ]
+}
